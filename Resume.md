@@ -53,7 +53,7 @@ Adobe **Photoshop**, Adobe **Illustrator**, Adobe **Premiere**, Adobe **InDesign
 
 # **PERSONAL SKILLS**
 
-Documentation, Copyediting, UI Design, UX Writing, Prototyping, Web Development, User Testing, SEO Optimization, Video Editing, Visual Design, Management, Written and Verbal Communication, Contextual Communication, Team Collaboration, Self-starting Tasks and Goals, Learning New Skills, Technical Problem Solving, Task Orientation, Research, Giving and Receiving Feedback
+Documentation, Copyediting, UI Design, UX Writing, Prototyping, Web Development, User Testing, SEO Optimization, Video Editing, Video Production, Visual Design, Management, Written and Verbal Communication, Contextual Communication, Team Collaboration, Self-starting Tasks and Goals, Learning New Skills, Technical Problem Solving, Task Orientation, Research, Giving and Receiving Feedback
 
 ---
 
